@@ -31,7 +31,7 @@ portfolio/
 ```
 
 ## Run Locally
-```bash
+   ```bash
 # From repo root
 cd portfolio
 
